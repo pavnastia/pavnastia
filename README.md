@@ -27,7 +27,7 @@ My portfolio focuses on business, product, and marketing analytics. I enjoy expl
 - **Marketing Analytics:** ROAS, CPA, CAC, ARPU, LTV/CAC, Cohort Analysis.
 - **Other Tools:** Jupyter Notebooks, Google Analytics, Excel, Git.
 
-## 📊 Featured Projects
+## 📊 Main Projects
 
 | Project | Tools | Description |
 |---|---|---|
