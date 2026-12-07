@@ -18,14 +18,15 @@ My portfolio focuses on business, product, and marketing analytics. I enjoy expl
 
 ## 🛠️ Technical Skills
 
-- **SQL:** JOINs, CTEs, Window Functions, Query Optimization.
-- **Python:** Pandas, NumPy, Matplotlib, Seaborn, Exploratory Data Analysis (EDA).
-- **Data Visualization:** Tableau, Power BI, Looker Studio.
-- **Spreadsheets:** Pivot Tables, Lookup Functions, Data Cleaning, Visualization.
-- **Statistics:** Hypothesis Testing, Sampling, Correlation, Statistical Significance.
-- **A/B Testing**: Planning, Reporting, Funnel Analysis, Conversion Analysis.
-- **Marketing Analytics:** ROAS, CPA, CAC, ARPU, LTV/CAC, Cohort Analysis.
-- **Other Tools:** Jupyter Notebooks, Google Analytics, Excel, Git.
+- **Spreadsheets:** Pivot Tables, Data Cleaning, Visualization
+- **SQL:** Advanced Queries, Window Functions, Query Optimization, Common Table Expressions (CTE)
+- **Python:** Pandas, NumPy, Matplotlib, Seaborn, Exploratory Data Analysis (EDA)
+- **Tableau:** Interactive Dashboards, Data Storytelling, Publishing
+- **Power BI:** Power Query, DAX, Data Modeling, Star Schema, Interactive Dashboards
+- **Statistics:** Sampling, Hypothesis Testing, Correlation, Statistical Significance
+- **A/B Testing:** Planning, Analysis, Reporting
+- **Other Tools:** Jupyter Notebooks, Google Analytics, Excel, Git
+
 
 ## 📊 Main Projects
 
