@@ -1,8 +1,8 @@
-# Hi, I'm Anastasiia Pavlenko 👋
+# Hi, I'm Anastasiia Pavlenko 
 
 **Data Analyst | SQL · Python · Power BI · Tableau · Google Sheets**
 
-## 👩‍💻 About Me
+##  About Me
 
 I am a Data Analyst with a master's degree in Mathematical Economics and Econometrics and a strong background in mathematics and statistics.
 
@@ -10,13 +10,13 @@ My portfolio focuses on business, product, and marketing analytics. I enjoy expl
 
 **Open to Data Analyst opportunities and professional collaboration.**
 
-## 📫 Contact Me
+##  Contact Me
 
 - **LinkedIn:** [Anastasiia Pavlenko](https://www.linkedin.com/in/anastasiia-pavlenko-4a16593b3/)
 - **Telegram:** [@pav_math](https://t.me/pav_math)
 - **Email:** pavlenkoanastasiia2509@gmail.com
 
-## 🛠️ Technical Skills
+##  Technical Skills
 
 - **Spreadsheets:** Pivot Tables, Data Cleaning, Visualization
 - **SQL:** Advanced Queries, Window Functions, Query Optimization, Common Table Expressions (CTE)
@@ -27,7 +27,7 @@ My portfolio focuses on business, product, and marketing analytics. I enjoy expl
 - **A/B Testing:** Planning, Analysis, Reporting
 - **Other Tools:** Jupyter Notebooks, Google Analytics, Excel, Git
 
-## 📊 Main Projects
+##  Main Projects
 
 | Project | Tools | Description |
 |---|---|---|
@@ -38,7 +38,7 @@ My portfolio focuses on business, product, and marketing analytics. I enjoy expl
 | [Exploratory Data Analysis for Online Store](https://github.com/pavnastia/Exploratory-data-analysis-for-online-store) | Python (Pandas, NumPy, Matplotlib, Seaborn, EDA, Correlation Analysis) | Data cleaning, profitability, product performance, and shipping analysis. |
 | [SQL Data Analysis](https://github.com/pavnastia/sql-data-analysis) | SQL (BigQuery, JOINs, CTEs, Window Functions, UNION ALL, Aggregations, Query Optimization), Looker Studio (Dashboards) | SQL case studies, advanced queries, marketing metrics, and query optimization. |
 
-## 📁 Additional Projects
+##  Additional Projects
 
 | Project | Tools | Focus |
 |---|---|---|
@@ -48,7 +48,7 @@ My portfolio focuses on business, product, and marketing analytics. I enjoy expl
 | [Marketing Channel Performance Analysis](https://github.com/pavnastia/marketing-channel-performance-analysis) | SQL (BigQuery, Window Functions, LAG, Deduplication, Data Aggregation) | Advertising efficiency, acquisition funnels, and unit economics. |
 
 
-## 🎓 Education & Professional Development
+##  Education & Professional Development
 
 ### Academic Education
 
@@ -65,7 +65,7 @@ Faculty of Mechanics and Mathematics
 - [**Genesis Analytics Week**](https://drive.google.com/file/d/1CiL5UNP_CWZ-mbr3AyN9kQOspz8Cyjor/view).
 - [**ITVDN MySQL Essential**](https://drive.google.com/file/d/1QgIrCFF_4xZ29MPtCOGJo25G0XHvLwdy/view).
 
-## 🌐 Languages
+##  Languages
 
 - **Ukrainian:** Native.
 - **English:** Intermediate (working toward Upper-Intermediate).
