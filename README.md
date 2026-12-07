@@ -27,26 +27,26 @@ My portfolio focuses on business, product, and marketing analytics. I enjoy expl
 - **A/B Testing:** Planning, Analysis, Reporting
 - **Other Tools:** Jupyter Notebooks, Google Analytics, Excel, Git
 
-
 ## 📊 Main Projects
 
 | Project | Tools | Description |
 |---|---|---|
-| [Marketing Performance & Growth Analytics](https://github.com/pavnastia/marketing-performance-growth-analytics) | Power BI, DAX, Power Query | Marketing efficiency, cohort-based revenue analysis, and budget recommendations. |
-| [First Payment Conversion Optimization](https://github.com/pavnastia/first-payment-conversion-optimization) | SQL, BigQuery, A/B Testing | Experiment design, conversion analysis, anomaly investigation, and product recommendations. |
-| [E-commerce Data Analysis](https://github.com/pavnastia/ecommerce-data-analysis) | Python, Tableau, Statistics | Sales performance, customer behavior, traffic channels, and hypothesis testing. |
-| [Global Sales Performance Analysis](https://github.com/pavnastia/global-sales-performance-analysis) | Google Sheets | Financial KPIs, geographic performance, ABC analysis, and dashboard reporting. |
-| [Exploratory Data Analysis for Online Store](https://github.com/pavnastia/Exploratory-data-analysis-for-online-store) | Python, Pandas | Data cleaning, profitability, product performance, and shipping analysis. |
-| [SQL Data Analysis](https://github.com/pavnastia/sql-data-analysis) | SQL, BigQuery, Looker Studio | SQL case studies, advanced queries, marketing metrics, and query optimization. |
+| [Marketing Performance & Growth Analytics](https://github.com/pavnastia/marketing-performance-growth-analytics) | Power BI (DAX, Power Query, Star Schema, Field Parameters, Dynamic Measures) | Marketing efficiency, cohort-based revenue analysis, and budget recommendations. |
+| [First Payment Conversion Optimization](https://github.com/pavnastia/first-payment-conversion-optimization) | SQL (BigQuery, Data Aggregation), A/B Testing (Hypothesis Testing, Conversion Analysis, Statistical Significance) | Experiment design, conversion analysis, anomaly investigation, and product recommendations. |
+| [E-commerce Data Analysis](https://github.com/pavnastia/ecommerce-data-analysis) | Python (Pandas, Matplotlib, Seaborn), Tableau, Statistics (Correlation, Hypothesis Testing) | Sales performance, customer behavior, traffic channels, and hypothesis testing. |
+| [Global Sales Performance Analysis](https://github.com/pavnastia/global-sales-performance-analysis) | Google Sheets (Pivot Tables, ABC Analysis, Dashboards) | Financial KPIs, geographic performance, ABC analysis, and dashboard reporting. |
+| [Exploratory Data Analysis for Online Store](https://github.com/pavnastia/Exploratory-data-analysis-for-online-store) | Python (Pandas, NumPy, Matplotlib, Seaborn, EDA, Correlation Analysis) | Data cleaning, profitability, product performance, and shipping analysis. |
+| [SQL Data Analysis](https://github.com/pavnastia/sql-data-analysis) | SQL (BigQuery, JOINs, CTEs, Window Functions, UNION ALL, Aggregations, Query Optimization), Looker Studio (Dashboards) | SQL case studies, advanced queries, marketing metrics, and query optimization. |
 
 ## 📁 Additional Projects
 
 | Project | Tools | Focus |
 |---|---|---|
-| [A/B Testing Statistical Analysis](https://github.com/pavnastia/ab-testing-statistical-analysis) | SQL, Python, Tableau | Automated conversion and statistical significance calculations. |
-| [Airline On-Time Performance Analysis](https://github.com/pavnastia/airline-on-time-performance-analysis) | SQL, BigQuery | Flight delays, route performance, and data quality analysis. |
-| [Sales Performance Analysis](https://github.com/pavnastia/sales-performance-analysis-google-sheets) | Google Sheets | Data preparation, customer segmentation, and sales reporting. |
-| [Marketing Channel Performance Analysis](https://github.com/pavnastia/marketing-channel-performance-analysis) | SQL, BigQuery | Advertising efficiency, acquisition funnels, and unit economics. |
+| [A/B Testing Statistical Analysis](https://github.com/pavnastia/ab-testing-statistical-analysis) | SQL, Python (Statistical Analysis, Automated Calculations), Tableau (Interactive Dashboards) | Automated conversion and statistical significance calculations. |
+| [Airline On-Time Performance Analysis](https://github.com/pavnastia/airline-on-time-performance-analysis) | SQL (BigQuery, Data Quality Checks) | Flight delays, route performance, and data quality analysis. |
+| [Sales Performance Analysis](https://github.com/pavnastia/sales-performance-analysis-google-sheets) | Google Sheets (Data Cleaning, Pivot Tables) | Data preparation, customer segmentation, and sales reporting. |
+| [Marketing Channel Performance Analysis](https://github.com/pavnastia/marketing-channel-performance-analysis) | SQL (BigQuery, Window Functions, LAG, Deduplication, Data Aggregation) | Advertising efficiency, acquisition funnels, and unit economics. |
+
 
 ## 🎓 Education & Professional Development
 
